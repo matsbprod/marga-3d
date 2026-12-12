@@ -1,34 +1,12 @@
 {
- "version": 2,
- "updatedAt": "2026-12-12T20:27:36.395Z",
+ "version": 3,
+ "updatedAt": "2026-12-12T20:43:16.534Z",
  "layers": [
   {
    "id": "l-default",
    "name": "Allmänt",
    "color": "#8A9BA8"
-  },
-  {
-   "id": "l-mxkv99hn3ljlx",
-   "name": "HULL",
-   "color": "#B5574A"
   }
  ],
- "parts": [
-  {
-   "id": "p-mxkv9cqpyqgn3",
-   "name": "HULL",
-   "layerId": "l-mxkv99hn3ljlx",
-   "color": null,
-   "note": "",
-   "file": {
-    "path": "parts/p-mxkv9cqpyqgn3/HULL.stp",
-    "name": "HULL.stp",
-    "size": 4187746,
-    "ext": "stp",
-    "sha": "51326f9149693b792e90f5cc3851e9ceff6e0be8"
-   },
-   "addedBy": "Mats",
-   "addedAt": "2026-12-12T20:27:36.394Z"
-  }
- ]
+ "parts": []
 }
