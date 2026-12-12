@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updatedAt": "2026-12-12T20:58:01.109Z",
+ "version": 11,
+ "updatedAt": "2026-12-12T21:01:20.819Z",
  "layers": [
   {
    "id": "l-default",
@@ -8,10 +8,27 @@
    "color": "#8A9BA8"
   },
   {
-   "id": "l-mxkvtyypf5qqi",
+   "id": "l-mxkwe4alm23ze",
    "name": "HULL",
    "color": "#B5574A"
   }
  ],
- "parts": []
+ "parts": [
+  {
+   "id": "p-mxkwgn76e1ipn",
+   "name": "HULL",
+   "layerId": "l-mxkwe4alm23ze",
+   "color": null,
+   "note": "",
+   "file": {
+    "path": "parts/p-mxkwgn76e1ipn/HULL.3dm",
+    "name": "HULL.3dm",
+    "size": 33520521,
+    "ext": "3dm",
+    "sha": "a0cf454c3b45efafba2bec5c38c0519935e4257c"
+   },
+   "addedBy": "Mats",
+   "addedAt": "2026-12-12T21:01:20.819Z"
+  }
+ ]
 }
